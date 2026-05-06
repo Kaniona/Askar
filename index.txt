@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="kk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ең үздік экспедициялық жоба</title>
+    <!-- Google Fonts for Typography -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Ең үздік экспедициялық жоба</h1>
+            <div class="subtitle">Туристік-өлкетану экспедициясы • 2025</div>
+            <div class="ornament-divider"></div>
+            <div class="project-info">
+                <p><strong>Қорғаушы:</strong> Бағдатқызы Арайлым (8-сынып, 14 жас)</p>
+                <p>arajlymbagdatkyzy9@gmail.com</p>
+                <p><strong>Жетекші:</strong> Алиакбарова Айгүл</p>
+                <p>Қызылорда облысы, Сырдария ауданы, Асқар Тоқмағамбетов ауылы, А.Тоқмағамбетов атындағы 135 орта
+                   <div class="bento-grid">
+            <div class="bento-card span-8 info-block">
+                <div class="card-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                </div>
+                <h2>Кіріспе</h2>
+                <p>Бір ауылдың өткені мен бүгінгі күнге дейінгі тарихын бүге-шегесіне дейін талдап, жіліктеу үшін архивтік құжаттарға сүйене отырып және көзі тірі, сол тарихи уақыттың куәгерлері ел шежіресін жетік білетін қариялардың айғағына ерекше иек арта жазып, дайындадық.</p>
+                <p>Шежіре деген шындық. Қазіргі А.Тоқмағанбетов ауылынан әрі аса қалсаңыз тұнаған тарих, шежірелі жерлерге кезігесіз. Өзі талай тарландар туып өскен топырақтың тұла бойы тарихқа тұнып тұр.</p>
+                <div class="quote-block">
+                    «Ақболтайдың қамысы будан-будан,<br>
+                    Атым үркіп жүрмейді аққан судан»
+                </div>
+                <p>Бұл арада Қараөзектің соңғы болысы Жантүгел Көбекбаевтың қыстауы болса, батысындағы «Нұран қожа» мешіті халық игілігіне жарады. Іргелес «Тоқмағанбет» қыстауы жатыр. Зортөбеде қазақтардың қалмақтармен шайқасқанын бірі білсе бірі біле бермейді.</p>
+            </div>
+
+            <div class="bento-card span-4 info-block">
+                <div class="card-icon" style="color: var(--accent2); background: rgba(99, 102, 241, 0.1); border-color: rgba(99, 102, 241, 0.2);">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                </div>
+                <h2>Ауыл тарихы</h2>
+                <p>Іргесі 1933 жылы «Ақтүйе» ұжымшары болып құрылды. 1949 жылы 18-партсъезд атындағы ұжымшардың орталығы болды.</p>
+                <p>1950 жылы «Майлықұм», «Бидайкөл», «Қызылорақ» ұжымшарлары бірікті. 1960 жылы ұжымшар орталығы Қопакөлге көшірілді.</p>
+                <p>Ауыл 1992 жылдан осы ауылдан шыққан белгілі қазақ ақыны, жазушысы А.Тоқмағамбетовтің есімімен аталады.</p>
+            </div>
+
+            <div class="bento-card span-6 info-block">
+                <div class="card-icon" style="color: var(--accent3); background: rgba(6, 182, 212, 0.1); border-color: rgba(6, 182, 212, 0.2);">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                </div>
+                <h2>Жобаның өзектілігі</h2>
+                <p>Қазіргі таңда жастардың туған өлкенің табиғаты мен тарихи-мәдени мұрасына қызығушылығының төмендеуі, сондай-ақ экологиялық мәдениеттің жеткіліксіз қалыптасуы өзекті мәселелердің бірі болып табылады.</p>
+                <ul>
+                    <li><strong>Ұлттық кодты сақтау:</strong> Жаһандану заманында жас ұрпақтың өз туған жерінің тарихын, табиғатын және мәдени мұрасын терең білуі — ұлттық бірегейлікті сақтаудың бірден-бір жолы.</li>
+                    <li><strong>Ішкі туризм мен цифрландыру:</strong> Заманауи технологияларды пайдалана отырып, бұл орындарды таныту — бүгінгі күннің талабы.</li>
+                    <li><strong>Экологиялық тәрбие:</strong> Экспедиция оқушылар мен жастардың бойында экологиялық мәдениетті қалыптастыруға мүмкіндік береді.</li>
+                </ul>
+            </div>
+
+            <div class="bento-card span-6 info-block">
+                <div class="card-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg>
+                </div>
+                <h2>Жобаның мақсаты мен міндеттері</h2>
+                <p><strong>Мақсаты:</strong> Туған өлкенің табиғи, тарихи және мәдени ерекшеліктерін зерттеу, оларды танып-білу арқылы оқушылардың отансүйгіштік сезімін қалыптастыру, туристік дағдыларын дамыту және өңірдің туристік әлеуетін насихаттау.</p>
+                <h3>Міндеттері:</h3>
+                <ul>
+                    <li>Таңдалған аймақтың тарихи, географиялық ерекшеліктерін зерттеу</li>
+                    <li>Экспедиция барысында бақылау, зерттеу дағдыларын қалыптастыру</li>
+                    <li>Туристік бағыттарды анықтау және оларды сипаттау</li>
+                    <li>Тың мәліметтер жинау (фото, видео, сұхбат, аңыздар)</li>
+                    <li>Цифрлық өнім (виртуалды тур, интерактивті карта) жасап шығару</li>
+                </ul>
+            </div>
+
+            <div class="bento-card span-12 info-block" style="background: linear-gradient(135deg, rgba(0, 229, 160, 0.05), rgba(99, 102, 241, 0.05)); border-color: rgba(99, 102, 241, 0.3);">
+                <div style="display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;">
+                    <div class="card-icon" style="margin-bottom: 0; min-width: 80px; height: 80px; background: rgba(99, 102, 241, 0.15); border-color: var(--accent2); color: var(--accent2);">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                    </div>
+                    <div style="flex: 1; min-width: 300px;">
+                        <h2 style="border: none; margin-bottom: 0.5rem; padding: 0;">Жобаның жаңалығы</h2>
+                        <div class="quote-block" style="margin: 0; background: transparent; padding-left: 0; border-left: none;">
+                            «Бұл жобаның ерекшелігі — біз тек нысандарды аралап қана қоймай, оларды заманауи медиа құралдары (мысалы, подкаст немесе интерактивті карта түрінде) арқылы жасөспірімдерге түсінікті тілд�        </div>де) жасөспірімдерге түсінікті тілде сөйлетуді
+                    мақсат тұтамыз».
+                </div>
+            </div>
+
+            <div class="info-block">
+                <h2>Күтілетін нәтижелер</h2>
+                <h3>1. Практикалық нәтижелер (Нақты өнімдер)</h3>
+                <ul>
+                    <li><strong>Интерактивті карта немесе жол көрсеткіш:</strong> Экспедиция бағыты бойынша ең қызықты
+                        нүктелер белгіленген, фотосуреттермен және қысқаша мәліметтермен толықтырылған цифрлық немесе
+                        баспа өнімі.</li>
+                    <li><strong>Медиа-контент жиынтығы:</strong> Әлеуметтік желілерге арналған танымдық видеороликтер
+                        сериясы, тревел-блог немесе «Қазақстанның киелі жерлері» атты фотоальбом.</li>
+                    <li><strong>Экспедиция күнделігі/есебі:</strong> Баруға ұсынылатын орындардың тізімі, көлік
+                        логистикасы және туристерге арналған пайдалы кеңестер жазылған жинақ.</li>
+                    <li><strong>Экологиялық ұсыныстар:</strong> Табиғи нысандарды сақтау бойынша жергілікті билікке
+                        немесе туристік орталықтарға арналған ұсыныстар пакеті.</li>
+                </ul>
+                <h3>2. Танымдық және ғылыми нәтижелер</h3>
+                <ul>
+                    <li>Туған өлке туралы терең білім алады; Туристік және зерттеу дағдылары қалыптасады.</li>
+                    <li><strong>Жаңа мәліметтер қоры:</strong> Ресми дереккөздерде кездеспейтін жергілікті аңыздарды,
+                        тарихи деректерді немесе сирек кездесетін флора мен фауна өкілдерін тіркеу.</li>
+                    <li><strong>Зерттеу жұмысы:</strong> Экспедиция барысында жиналған материалдар негізінде жазылған
+                        ғылыми мақала немесе жобалық жұмыс.</li>
+                </ul>
+                <h3>3. Тұлғалық және әлеуметтік нәтижелер</h3>
+                <ul>
+                    <li><strong>Патриоттық тәрбие:</strong> Өз туған өлкесінің тарихы мен табиғатына деген
+                        сүйіспеншіліктің артуы, ұлттық құндылықтарды тереңірек түсіну. Оқушылардың отансүйгіштік қасиеті
+                        дамиды.</li>
+                    <li><strong>Дағдылардың дамуы (Soft Skills):</strong> Командада жұмыс істеу, далалық жағдайда өмір
+                        ছুটিруге бейімделу, зерттеушілік және коммуникативтік дағдыларды (сұхбат алу, ақпаратты
+                        сараптау) шыңдау.</li>
+                    <li><strong>Туризмді насихаттау:</strong> Оқушылар мен жастар арасында ішкі туризмге деген
+                        қызығушылықты ояту және салауатты өмір салтын дәріптеу.</li>
+                </ul>
+                <h3>Қорытынды тиімділік:</h3>
+                <div class="quote-block">
+                    «Жоба нәтижесінде Қазақстанның туристік нысандары туралы ақпараттық база кеңейіп, жастардың туған
+                    жерге деген жауапкершілігі артады. Дайындалған медиа-материалдар еліміздің ішкі туризмін
+                    жарнамалауға дайын құрал ретінде қызмет етеді».
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-section">
+        <div class="map-container" id="mapContainer">
+            <!-- Ensure you replace this src with your actual map image path -->
+            <img id="mapImage" src="karta.png" alt="Асқар Тоқмағамбетов ауылының картасы">
+            <!-- Pins will be injected here via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Side Panel Overlay -->
+    <div class="panel-overlay" id="panelOverlay"></div>
+
+    <!-- Side Panel -->
+    <aside class="side-panel" id="sidePanel">
+        <div class="panel-header">
+            <button class="close-btn" id="closeBtn">✕</button>
+            <h2 class="panel-title" id="panelTitle">Location Name</h2>
+            <p class="panel-desc" id="panelDesc">Location description goes here.</p>
+        </div>
+        <div class="panel-content">
+            <div id="topMediaContainer"
+                style="margin-bottom: 20px; border-radius: 12px; overflow: hidden; border: 1px solid rgba(0, 212, 170, 0.3); box-shadow: 0 4px 20px rgba(0,0,0,0.4); display: none;">
+            </div>
+            <div class="upload-zone" id="uploadZone">
+                <span class="upload-icon">
+                    <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                </span>
+                <p class="upload-text">Файлдарды осында тастаңыз немесе басыңыз</p>
+                <p class="upload-hint">Фото (JPG, PNG, WEBP) немесе Видео (MP4, MOV).<br>Максималды өлшемі: 10MB</p>
+                <input type="file" id="fileInput" accept="image/jpeg, image/png, image/webp, video/mp4, video/quicktime"
+                    multiple>
+                <p class="error-msg" id="errorMsg"></p>
+            </div>
+
+            <div class="gallery-title">
+                <span>Медиа галерея</span>
+                <span id="pinMediaCount" style="font-size: 1rem; color: var(--cream); font-family: var(--font-body);">📸
+                    0</span>
+            </div>
+            <div class="media-grid" id="mediaGrid">
+                <!-- Media items will appear here -->
+            </div>
+        </div>
+    </aside>
+
+    <!-- Lightbox for full screen viewing -->
+    <div class="lightbox" id="lightbox">
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose">✕</button>
+            <div id="lightboxMedia"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-quote">
+            "Зортөбенің шығып биік төсіне,<br>
+            Ой арманның мініп алып көшіне.<br>
+            Кең даланы қыдырасың қиялымен,<br>
+            Жігіт күнің түсер сонда есіңе."
+        </div>
+        <div class="footer-author">— Асқар Тоқмағамбетов</div>
+        <div class="footer-ornament">
+            <svg width="120" height="20" viewBox="0 0 120 20" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="footGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" style="stop-color:#00d4aa;stop-opacity:0" />
+                        <stop offset="50%" style="stop-color:#00d4aa;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:0" />
+                    </linearGradient>
+                </defs>
+                <line x1="10" y1="10" x2="110" y2="10" stroke="url(#footGrad)" stroke-width="2" />
+                <circle cx="60" cy="10" r="3" fill="#00d4aa" />
+            </svg>
+        </div>
+    </footer>
+
+    <script>
+        const MAX_FILE_SIZE = 10 * 1024 * 1024; // 10MB
+
+        const predefinedFiles = {
+            1: { type: 'video/mp4', src: 'video1.mp4' },
+            2: { type: 'image/jpeg', src: 'photo2.jpeg' },
+            3: { type: 'video/mp4', src: 'video3.mp4' },
+            4: { type: 'video/mp4', src: 'video4.mp4' },
+            5: { type: 'video/mp4', src: 'video5.mp4' },
+            6: { type: 'video/mp4', src: 'video6.mp4' },
+            7: { type: 'video/mp4', src: 'video7.mp4' },
+            8: { type: 'video/mp4', src: 'video8.mp4' },
+            9: { type: 'image/jpeg', src: 'photo9.jpeg' },
+            10: { type: 'video/mp4', src: 'video10.mp4' }
+        };
+
+        const locations = [
+            {
+                id: 1,
+                name: "Асқар ауылы",
+                desc: "Ауыл 1992 жылдан бастап белгілі қазақ ақыны және жазушысы Асқар Тоқмағамбетовтің есімімен аталады. Іргесі 1933 жылы 'Ақтүйе' ұжымшары болып қаланған.",
+                x: 50, y: 15
+            },
+            {
+                id: 2,
+                name: "Баба Ишан мешіті",
+                desc: "Жергілікті халықтың рухани орталығы болған киелі мешіт. Қараөзек өзені бойындағы ежелгі діни ескерткіш.",
+                x: 25, y: 30
+            },
+            {
+                id: 3,
+                name: "Тоқмағамбет қыстауы",
+                desc: "Ақиық ақын Асқар Тоқмағамбетовтің туып-өскен киелі жері. Осы топырақта ол алғашқы жырларын жырлаған.",
+                x: 18, y: 50
+            },
+            {
+                id: 4,
+                name: "Нұран қожа мешіті",
+                desc: "Халық игілігіне жараған ежелгі мешіт. 'Өн ділдә' жармасының батыс жағалауында орналасқан тарихи нысан.",
+                x: 22, y: 75
+            },
+            {
+                id: 5,
+                name: "Басқынбай қыстауы",
+                desc: "Қараөзек дариясы бойындағы ежелгі қыстау. Халық шежіресінде аты аталатын тарихи мекен.",
+                x: 52, y: 85
+            },
+            {
+                id: 6,
+                name: "Таңсықбай қыстауы",
+                desc: "'Өн ділдә' жармасы бойындағы мал шаруашылығымен айналысқан ата-бабаларымыздың қысқы мекені.",
+                x: 72, y: 78
+            },
+            {
+                id: 7,
+                name: "Зор төбе",
+                desc: "Қазақтардың қалмақтармен шайқасқан тарихи орны. Асқар атамыз бұл төбе туралы: 'Зортөбенің шығып биік төсіне, ой арманның мініп алып көшіне...' деп жырлаған.",
+                x: 88, y: 60
+            },
+            {
+                id: 8,
+                name: "Бесік қалған",
+                desc: "Жергілікті аңыздарда аты өшпес тарихи орын. Халық жадында сақталған киелі мекен.",
+                x: 85, y: 35
+            },
+            {
+                id: 9,
+                name: "Бегілік қыстауы",
+                desc: "Қараөзек бойының соңғы болысы Жантүгел Көбекбаевтың қыстауына жақын орналасқан тарихи нысан.",
+                x: 65, y: 22
+            },
+            {
+                id: 10,
+                name: "Өн ділдә",
+                desc: "Қараөзектен саға салып, 'Түлкілі' көлін толтырып, 'Зортөбеге' жектеген тарихи жарма (өзен).",
+                x: 45, y: 48
+            }
+        ];
+
+        let currentPinId = null;
+
+        // DOM Elements
+        const mapContainer = document.getElementById('mapContainer');
+        const sidePanel = document.getElementById('sidePanel');
+        const panelOverlay = document.getElementById('panelOverlay');
+        const closeBtn = document.getElementById('closeBtn');
+        const panelTitle = document.getElementById('panelTitle');
+        const panelDesc = document.getElementById('panelDesc');
+        const uploadZone = document.getElementById('uploadZone');
+        const fileInput = document.getElementById('fileInput');
+        const errorMsg = document.getElementById('errorMsg');
+        const mediaGrid = document.getElementById('mediaGrid');
+        const pinMediaCount = document.getElementById('pinMediaCount');
+        const lightbox = document.getElementById('lightbox');
+        const lightboxMedia = document.getElementById('lightboxMedia');
+        const lightboxClose = document.getElementById('lightboxClose');
+        const globalCounter = document.getElementById('globalCounter');
+
+        function init() {
+            renderPins();
+            setupEventListeners();
+            // updateGlobalCounter(); // Disabled as per user request
+        }
+
+        function renderPins() {
+            locations.forEach(loc => {
+                const pin = document.createElement('div');
+                pin.className = 'pin';
+                pin.style.left = loc.x + '%';
+                pin.style.top = loc.y + '%';
+                pin.dataset.id = loc.id;
+                const mediaCount = getMediaForPin(loc.id).length;
+                const badgeClass = mediaCount > 0 ? 'pin-badge visible' : 'pin-badge';
+                pin.innerHTML = `
+                    <div class="pin-pulse"></div>
+                    <div class="${badgeClass}" id="badge-${loc.id}">📸 ${mediaCount}</div>
+                    <div class="pin-marker">
+                        <span class="pin-number">${loc.id}</span>
+                    </div>
+                    <div class="pin-shadow"></div>
+                    <div class="pin-label">${loc.name}</div>
+                `;
+
+                pin.addEventListener('click', (e) => {
+                    openPanel(loc);
+                });
+                mapContainer.appendChild(pin);
+            });
+        }
+
+        // Local Storage Helpers
+        function getMediaForPin(pinId) {
+            try {
+                const data = localStorage.getItem('expedition_media_' + pinId);
+                return data ? JSON.parse(data) : [];
+            } catch (e) {
+                console.error("Storage error", e);
+                return [];
+            }
+        }
+
+        function saveMediaForPin(pinId, mediaArray) {
+            try {
+                localStorage.setItem('expedition_media_' + pinId, JSON.stringify(mediaArray));
+                return true;
+            } catch (e) {
+                if (e.name === 'QuotaExceededError') {
+                    showError("Жад толып кетті! Алдыңғы файлдарды өшіріңіз.");
+                } else {
+                    showError("Сақтау кезінде қате кетті.");
+                }
+                return false;
+            }
+        }
+
+        // Counter Updates
+        function updateGlobalCounter() {
+            let total = 0;
+            locations.forEach(loc => {
+                total += getMediaForPin(loc.id).length;
+            });
+            globalCounter.textContent = `📸 Жүктелген: ${total} файл`;
+        }
+
+        function updatePinBadge(pinId) {
+            const count = getMediaForPin(pinId).length;
+            const badge = document.getElementById('badge-' + pinId);
+            if (badge) {
+                badge.textContent = `📸 ${count}`;
+                if (count > 0) {
+                    badge.classList.add('visible');
+                } else {
+                    badge.classList.remove('visible');
+                }
+            }
+        }
+
+        // Panel Management
+        function openPanel(loc) {
+            currentPinId = loc.id;
+            panelTitle.textContent = loc.name;
+            panelDesc.textContent = loc.desc;
+            errorMsg.style.display = 'none';
+
+            const topMediaContainer = document.getElementById('topMediaContainer');
+
+            topMediaContainer.innerHTML = '';
+            const preFile = predefinedFiles[currentPinId];
+            if (preFile) {
+                if (preFile.type.startsWith('image/')) {
+                    const img = document.createElement('img');
+                    img.src = preFile.src;
+                    img.style.width = '100%';
+                    img.style.display = 'block';
+                    img.alt = "Тарихи фото";
+                    img.onerror = () => { topMediaContainer.style.display = 'none'; };
+                    img.onclick = () => openLightbox({ type: preFile.type, data: preFile.src, name: loc.name });
+                    img.style.cursor = 'pointer';
+                    topMediaContainer.appendChild(img);
+                } else if (preFile.type.startsWith('video/')) {
+                    const vid = document.createElement('video');
+                    vid.src = preFile.src;
+                    vid.controls = true;
+                    vid.style.width = '100%';
+                    vid.style.display = 'block';
+                    vid.style.cursor = 'pointer';
+                    vid.onclick = () => openLightbox({ type: preFile.type, data: preFile.src, name: loc.name });
+                    vid.onerror = () => { topMediaContainer.style.display = 'none'; };
+                    topMediaContainer.appendChild(vid);
+                }
+                topMediaContainer.style.display = 'block';
+            } else {
+                topMediaContainer.style.display = 'none';
+            }
+
+            renderGallery();
+
+            sidePanel.classList.add('active');
+            panelOverlay.classList.add('active');
+            document.body.style.overflow = 'hidden'; // Prevent background scroll
+        }
+
+        function closePanel() {
+            sidePanel.classList.remove('active');
+            panelOverlay.classList.remove('active');
+            document.body.style.overflow = '';
+            currentPinId = null;
+        }
+
+        // Gallery Management
+        function renderGallery() {
+            if (!currentPinId) return;
+
+            const mediaArray = getMediaForPin(currentPinId);
+            pinMediaCount.textContent = `📸 ${mediaArray.length}`;
+            mediaGrid.innerHTML = '';
+
+            // preFile logic has been moved to openPanel to render a large preview directly
+
+            if (mediaArray.length === 0) {
+                return;
+            }
+
+            mediaArray.forEach((item, index) => {
+                const div = document.createElement('div');
+                div.className = 'media-item';
+
+                if (item.type.startsWith('image/')) {
+                    div.innerHTML = `<img src="${item.data}" alt="Upload">`;
+                } else if (item.type.startsWith('video/')) {
+                    div.innerHTML = `
+                        <video src="${item.data}#t=0.1" preload="metadata"></video>
+                        <div class="play-icon"></div>
+                    `;
+                }
+
+                // Delete Button
+                const delBtn = document.createElement('button');
+                delBtn.className = 'delete-btn';
+                delBtn.innerHTML = '✕';
+                delBtn.title = "Өшіру";
+                delBtn.onclick = (e) => {
+                    e.stopPropagation();
+                    deleteMedia(index);
+                };
+                div.appendChild(delBtn);
+
+                // Open Lightbox
+                div.onclick = () => openLightbox(item);
+
+                mediaGrid.appendChild(div);
+            });
+        }
+
+        function deleteMedia(index) {
+            if (!confirm("Бұл файлды өшіруге сенімдісіз бе?")) return;
+            const mediaArray = getMediaForPin(currentPinId);
+            mediaArray.splice(index, 1);
+            saveMediaForPin(currentPinId, mediaArray);
+            renderGallery();
+            updatePinBadge(currentPinId);
+            // updateGlobalCounter();
+        }
+
+        // File Handling
+        function handleFiles(files) {
+            if (!currentPinId) return;
+            errorMsg.style.display = 'none';
+
+            Array.from(files).forEach(file => {
+                if (file.size > MAX_FILE_SIZE) {
+                    showError(`"${file.name}" файлы тым үлкен (10MB-тан аспауы тиіс).`);
+                    return;
+                }
+
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const mediaArray = getMediaForPin(currentPinId);
+                    const newItem = {
+                        name: file.name,
+                        type: file.type,
+                        data: e.target.result,
+                        timestamp: new Date().getTime()
+                    };
+
+                    mediaArray.push(newItem);
+                    if (saveMediaForPin(currentPinId, mediaArray)) {
+                        renderGallery();
+                        updatePinBadge(currentPinId);
+                        // updateGlobalCounter();
+                    }
+                };
+                reader.readAsDataURL(file);
+            });
+        }
+
+        function showError(msg) {
+            errorMsg.textContent = msg;
+            errorMsg.style.display = 'block';
+        }
+
+        // Lightbox Management
+        function openLightbox(item) {
+            console.log("openLightbox called with:", item);
+            if (!lightboxMedia || !lightbox) {
+                console.error("Lightbox elements missing!");
+                return;
+            }
+
+            lightboxMedia.innerHTML = '';
+
+            const contentWrapper = document.createElement('div');
+            contentWrapper.style.textAlign = 'center';
+            contentWrapper.style.width = '100%';
+
+            if (item.type.startsWith('image/')) {
+                const img = document.createElement('img');
+                img.src = item.data;
+                img.style.maxWidth = '100%';
+                img.style.maxHeight = '80vh';
+                img.style.border = '2px solid var(--gold)';
+                img.onload = () => console.log("Image loaded successfully");
+                img.onerror = (e) => console.error("Image load error:", e);
+                contentWrapper.appendChild(img);
+            } else if (item.type.startsWith('video/')) {
+                const vid = document.createElement('video');
+                vid.src = item.data;
+                vid.controls = true;
+                vid.autoplay = true;
+                vid.muted = true; // Often required for autoplay
+                vid.playsInline = true;
+                vid.style.maxWidth = '100%';
+                vid.style.maxHeight = '80vh';
+                vid.style.display = 'block';
+                vid.style.margin = '0 auto';
+                vid.onloadeddata = () => console.log("Video loaded successfully");
+                vid.onerror = (e) => {
+                    console.error("Video load error:", vid.error);
+                    const errorTip = document.createElement('p');
+                    errorTip.style.color = 'white';
+                    errorTip.style.marginTop = '10px';
+                    errorTip.textContent = "Видео ашылмады (Қате: " + (vid.error ? vid.error.code : 'белгісіз') + "). Төмендегі сілтемемен көріңіз:";
+                    contentWrapper.appendChild(errorTip);
+                };
+                contentWrapper.appendChild(vid);
+            }
+
+            // Add a title
+            if (item.name) {
+                const title = document.createElement('h3');
+                title.textContent = item.name;
+                title.style.color = 'var(--gold)';
+                title.style.margin = '15px 0 10px';
+                title.style.fontFamily = 'var(--font-head)';
+                contentWrapper.insertBefore(title, contentWrapper.firstChild);
+            }
+
+            // Add a download/view link as a fallback
+            const link = document.createElement('a');
+            link.href = item.data;
+            link.target = '_blank';
+            link.textContent = "Толық экранда ашу / Жүктеу";
+            link.style.display = 'inline-block';
+            link.style.marginTop = '15px';
+            link.style.color = 'var(--gold)';
+            link.style.textDecoration = 'none';
+            link.style.fontSize = '14px';
+            link.style.border = '1px solid var(--gold)';
+            link.style.padding = '8px 20px';
+            link.style.borderRadius = '20px';
+
+            contentWrapper.appendChild(link);
+            lightboxMedia.appendChild(contentWrapper);
+
+            lightbox.classList.add('active');
+            console.log("Lightbox activated");
+        }
+
+        function closeLightbox() {
+            lightbox.classList.remove('active');
+            lightboxMedia.innerHTML = ''; // Stop video playback
+        }
+
+        // Event Listeners
+        function setupEventListeners() {
+            closeBtn.addEventListener('click', closePanel);
+            panelOverlay.addEventListener('click', closePanel);
+
+            lightboxClose.addEventListener('click', closeLightbox);
+            lightbox.addEventListener('click', (e) => {
+                if (e.target === lightbox) closeLightbox();
+            });
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    if (lightbox.classList.contains('active')) {
+                        closeLightbox();
+                    } else if (sidePanel.classList.contains('active')) {
+                        closePanel();
+                    }
+                }
+            });
+
+            // Drag and Drop
+            uploadZone.addEventListener('dragover', (e) => {
+                e.preventDefault();
+                uploadZone.classList.add('dragover');
+            });
+
+            uploadZone.addEventListener('dragleave', () => {
+                uploadZone.classList.remove('dragover');
+            });
+
+            uploadZone.addEventListener('drop', (e) => {
+                e.preventDefault();
+                uploadZone.classList.remove('dragover');
+                if (e.dataTransfer.files.length > 0) {
+                    handleFiles(e.dataTransfer.files);
+                }
+            });
+
+            fileInput.addEventListener('change', (e) => {
+                if (e.target.files.length > 0) {
+                    handleFiles(e.target.files);
+                }
+                fileInput.value = ''; // Reset
+            });
+        }
+
+        // Start
+        try {
+            init();
+        } catch (err) {
+            alert("Қате шықты: " + err.message);
+        }
+
+        // Scroll Reveal Animation
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.classList.add('visible');
+                    }, index * 100);
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+        document.querySelectorAll('.info-block').forEach(block => {
+            observer.observe(block);
+        });
+
+    </script>
+</body>
+
+</html>
